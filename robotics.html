@@ -88,7 +88,7 @@
     <div class="proj-head">
       <span class="num">01</span>
       <div>
-        <h2>Quadruped Locomotion Through Mud</h2>
+        <h2>Locomotion Through Deep Mud</h2>
         <div class="where">Robomechanics Lab, CMU · Collaboration with FieldAI · <span class="wip">In progress</span></div>
       </div>
     </div>
@@ -103,12 +103,8 @@
         </div>
       </div>
       <div class="text">
-        <p>A collaborative research grant between the Robomechanics Lab and FieldAI, this project develops an approach for mud-adaptive locomotion. 
-           Mud exhibits a complex, viscoplastic behavior, which introduces unmodeled shear, resistive, and suction forces during 
-           swing, intrusion, and extrusion phases of a robot's gait. These forces are dependent on the mud's rheology, which current 
-           high fidelity simulators model but are difficult to leverage for large-scale reinforcement learning. My work involves 
-           reduced-order modeling to characterize these nonlinear forces on the robot, and designing learned controllers for adaptive locomotion.  </p>
-        <p></p>
+        <p>Quadrupeds deployed for search and rescue or industrial inspection must be highly robust to unstructured terrain. Deep mud is a common failure mode for legged robots because of the non-linear, history-dependent forces on the feet, which can produce suction on extraction and sinkage that depends on loading rate. Mud shows both solid and fluid-like behavior and is typically modeled with particle simulation, but these simulators are computationally expensive and sensitive to material hyperparameters, making it unreliable to train controllers in them and transfer those controllers to hardware.</p>
+        <p>A collaboration between the Robomechanics Lab and FieldAI, this research models mud and trains adaptive controllers for mud-adaptive locomotion. My work spans control, estimation, and simulation of the robot in environments that model mud. I designed a reduced-order model to characterize the non-linear forces on the robot's feet, wrote an estimator inspired by RMA that infers environmental properties from an encoded proprioceptive latent, and trained a controller. Policies trained in my reduced-order mud environment saw a 125.7% increase in speed and a 58.5% decrease in mechanical cost of transport when deployed in Genesis, a higher-fidelity material point method (MPM) simulator. Because MPM environments don't model suction forces, we are now transferring the controller onto hardware and testing its performance there.</p>
         <ul class="chips"><li>NVIDIA Isaac</li><li>Newton</li><li>Genesis</li><li>Reinforcement Learning</li><li>Python</li></ul>
       </div>
     </div>
@@ -134,12 +130,8 @@
         </div>
       </div>
       <div class="text">
-        <p>Quadruped gaits are usually labeled as a walk or a trot, but one gait can run at many duty factors, speeds, and stance
-           widths. We show that duty factor, the fraction of a gait cycle each foot spends on the ground, predicts how robust a
-           quadruped's locomotion is far better than gait type. At a matched duty factor, walking and trotting perform statistically the same.</p>
-        <p>The trend holds across three independent controllers: whole-body trajectory optimization, a reinforcement learning policy
-           that learns to pick higher duty factors as terrain narrows, and centroidal MPC on a real Unitree Go2. On a 15 cm beam,
-           the Go2 crossed every time at a 0.75 duty factor, with no tail or reaction wheel.</p>
+        <p>Quadrupeds are being deployed on construction sites, offshore electrical substations, and in mine tunnels, where steep slopes, narrow paths, and disturbances can cause falls. Narrow paths are especially hard because they shrink the foothold margin, and prior approaches rely on torso control, tails, or reaction wheels. This work asks whether choosing gait parameters alone can keep a robot stable on narrow terrain. Across three control approaches, duty factor predicts local error convergence better than gait type. On hardware, a Unitree Go2 crossed a 0.15&nbsp;m beam at 0.3, 0.4, and 0.5&nbsp;m/s. Trot at duty factor 0.5 succeeded in 12 of 15 trials, with all three failures involving a loss of balance mid-beam, while both gaits at duty factor 0.75 succeeded in all 30 trials.</p>
+        <p>I ran the hardware experiments on the Go2 and added a corrective lateral gain so the robot could track the beam centerline. Before the gain, every hardware trial failed as the robot's center of mass drifted outside its support polygon; with it in place, every trial crossed the beam. The gain was held constant across all duty-factor conditions, so that failures on the beam reflect the duty factor rather than the lateral correction.</p>
         <ul class="chips"><li>Submitted to ICRA 2026, Pending Review</li><li>MPC</li><li>Estimation</li></ul>
         <div class="out"><a href="https://arxiv.org/abs/2609.22073" target="_=blank" rel="noopener">Arxiv Link ↗</a></div>
       </div>
@@ -151,7 +143,7 @@
     <div class="proj-head">
       <span class="num">03</span>
       <div>
-        <h2>Quad-SDK: MuJoCo Integration, Plotting Code</h2>
+        <h2>Quad-SDK Update</h2>
         <div class="where">Robomechanics Lab, CMU</div>
       </div>
     </div>
@@ -182,14 +174,8 @@
         </div>
       </div>
       <div class="text">
-        <p>I contributed to Quad-SDK, a full-stack, open-source, ROS-based framework for quadruped control and locomotion. As part of Quad-SDK's migration 
-          to ROS2, I've added support for MuJoCo as an alternative to Gazebo's hard contact model. MuJoCo's convex-optimization-based contact solver produces 
-          smoother, better conditioned dynamics, which has grown in popularity for modern robotics research for simulation and learning control policies. I added 
-          compatibility between a range of quadrupeds and Quad-SDK's existing environment samples, wiring them both into the original control stack. </p>
-        <p>I've also written plotting code to visualize hardware bag files and analyze quadruped performance under various conditions. Quad-SDK has plotting code 
-          written in MATLAB, which produces paper-quality plots at the cost of generation speed. I built faster tooling suited to day-to-day debugging and analysis 
-          with Python. This code has been used to debug and analyze quadruped performance on several quadruped projects in the Lab. 
-        </p>
+        <p>Quad-SDK is a full-stack, open-source, ROS-based framework for quadruped control and locomotion. As part of its migration to ROS2, I added MuJoCo support as an alternative to Gazebo's hard contact model. MuJoCo's convex-optimization-based contact solver produces smoother, better-conditioned dynamics, which suits modern robotics research in simulation and learning control policies. I made the eight quadrupeds offered in Quad-SDK compatible with its 17 existing environments and wired them into the control architecture, then tested each robot in each environment for traversability with qualitative checks.</p>
+        <p>I also wrote plotting code to visualize hardware bag files and analyze quadruped performance under various conditions. Quad-SDK's existing plotting code is written in MATLAB, which produces publication-quality plots at the cost of generation speed, so I built faster Python tooling suited to day-to-day debugging and analysis. It has been used to debug and analyze quadruped performance on a balance beam and through compliant entanglements.</p>
         <ul class="chips"><li>MuJoCo</li><li>Quad-SDK</li><li>ROS2</li><li>Simulation</li><li>Python</li></ul>
       </div>
     </div>
@@ -349,7 +335,7 @@
     <div class="proj-head">
       <span class="num">09</span>
       <div>
-        <h2>SESMA 3.0 — Soft Exosuit for Spinal Muscular Atrophy</h2>
+        <h2>SESMA III</h2>
         <div class="where">Senior capstone · Stevens Institute of Technology</div>
       </div>
     </div>
@@ -366,8 +352,8 @@
         </div>
       </div>
       <div class="text">
-        <p>An external device to assist type III SMA patients with sit-to-stand transitions. It autonomously detects when the user wants to stand, actuates a spring tied to a spool, and a cable routed down the wearer's leg pulls them up. It achieved 10% assistance against the previous iteration's 3–4%, with total volume down 17% and width down 28%.</p>
-        <p>The main challenge was using a single motor to actuate both the spring charging mechanism and the cam that changes state, solved with a geared switching mechanism. To detect the transition we ran motion capture with markers routed like the cable, built 3D splines through the points, and discretised them to approximate how much cable length changes from sitting to standing — then actuated at the point of maximum knee torque.</p>
+        <p>Patients with type III SMA struggle to stand up on their own and often need a nurse or external aid. We designed and built an external device to assist with sit-to-stand transitions. The device autonomously detects when the user wants to stand, then actuates a spring tied to a spool, which pulls a cable routed down the wearer's leg to lift them. It achieved a 10% knee-torque reduction, compared with 3–4% for the previous iteration, while shrinking its total volume by 17% and its width by 28%.</p>
+        <p>The main challenge was using a single motor to actuate both the spring-charging mechanism and the cam that changes the device's state. I solved this with a geared switching mechanism. To detect when a transition was necessary, we ran motion capture with markers placed on the leg where the cable would be routed. I fit a 3D spline through the points and discretised it to approximate how much the cable length changes from sitting to standing, then designed the actuation to occur at the point of maximum knee torque.</p>
         <ul class="chips"><li>Mechatronics</li><li>3D Splines</li><li>CAD</li><li>SolidWorks</li><li>Machining</li></ul>
       </div>
     </div>
