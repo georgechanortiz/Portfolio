@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sim Playground | George Ortiz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="mark" href="index.html">GEORGE ORTIZ<span></span></a>
+    <nav>
+      <a href="robotics.html">Robotics</a>
+      <a href="miscellaneous.html">Extracurriculars</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap playground-intro">
+  <section>
+    <div class="sec-head"><h2>Sim playground</h2></div>
+    <p class="body-text">A small 2D toy inspired by my <a href="robotics.html#quad">mud locomotion research</a>. Switch the terrain to see how the gait copes, drag across the field to lead the robot, or pick it up and toss it.</p>
+  </section>
+</main>
+
+<section class="banner" aria-label="Interactive quadruped walking through mud">
+  <h1 class="visually-hidden">Sim playground</h1>
+  <canvas id="mud-banner" tabindex="0" role="img"
+          aria-label="Interactive mud field with a quadruped robot. Drag across the mud to lead the robot, or grab the robot to pick it up and toss it. It patrols the mud on its own; arrow keys nudge its goal."></canvas>
+  <p class="banner-hint">drag to lead the robot · grab it to toss it</p>
+  <div class="banner-actions">
+    <label class="visually-hidden" for="banner-terrain">Terrain</label>
+    <select id="banner-terrain" class="banner-terrain">
+      <option value="firm">Firm soil</option>
+      <option value="wet">Wet mud</option>
+      <option value="slurry">Slurry</option>
+      <option value="vines">Vines</option>
+    </select>
+  </div>
+</section>
+
+<footer class="wrap">
+  <div class="inner">
+    <div class="links">
+      <a href="mailto:georgechan930@gmail.com">georgechan930@gmail.com</a>
+      <a href="https://github.com/georgechanortiz" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/george-ortiz-12120420b/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="copy">© 2026 George Ortiz</div>
+  </div>
+</footer>
+
+<script src="mudbot.js" defer></script>
+</body>
+</html>

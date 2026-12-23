@@ -567,15 +567,6 @@
     for (let y = top - g; y > 0; y -= g) { ctx.moveTo(0, y + 0.5); ctx.lineTo(W, y + 0.5); }
     ctx.stroke();
 
-    // name as a backdrop wordmark, centred in the sky above the robot's back
-    const size = Math.min(top * 0.62, W / 6.4);
-    const midY = top * 0.42, base = midY + size * 0.34; // alphabetic baseline for caps centred on midY
-    ctx.font = `700 ${size}px "Anek Devanagari", sans-serif`;
-    ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-    const ng = ctx.createLinearGradient(0, base - size * 0.75, 0, base);
-    ng.addColorStop(0, 'rgba(240,242,244,.42)'); ng.addColorStop(1, 'rgba(240,242,244,.2)');
-    ctx.fillStyle = ng;
-    ctx.fillText('George Ortiz', W / 2, base);
 
     // mud plane (top surface seen at a shallow angle)
     const pg = ctx.createLinearGradient(0, top, 0, groundY);

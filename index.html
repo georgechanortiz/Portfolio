@@ -6,7 +6,7 @@
 <title>George Ortiz | Robotics Researcher</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@100..800&family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="theme.css">
 </head>
 <body>
@@ -15,8 +15,6 @@
   <div class="wrap">
     <a class="mark" href="index.html">GEORGE ORTIZ<span></span></a>
     <nav>
-      <a href="#about">About Me</a>
-      <!-- <a href="#experience">Experience</a> -->
       <a href="robotics.html">Robotics</a>
       <a href="miscellaneous.html">Extracurriculars</a>
       <a href="resume.html">Resume</a>
@@ -24,32 +22,29 @@
   </div>
 </header>
 
-<!-- ===================== MUD BANNER ===================== -->
-<section class="banner" aria-label="Interactive quadruped walking through mud">
-  <h1 class="visually-hidden">George Ortiz</h1>
-  <canvas id="mud-banner" tabindex="0" role="img"
-          aria-label="Interactive mud field with a quadruped robot. Drag across the mud to lead the robot, or grab the robot to pick it up and toss it. It patrols the mud on its own; arrow keys nudge its goal."></canvas>
-  <p class="banner-hint">drag to lead the robot · grab it to toss it</p>
-  <div class="banner-actions">
-    <label class="visually-hidden" for="banner-terrain">Terrain</label>
-    <select id="banner-terrain" class="banner-terrain">
-      <option value="firm">Firm soil</option>
-      <option value="wet">Wet mud</option>
-      <option value="slurry">Slurry</option>
-      <option value="vines">Vines</option>
-    </select>
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>George Ortiz</h1>
+      <p class="status">MS Mechanical Engineering, CMU, 2027<br>Robomechanics Lab, advised by Prof. Aaron Johnson</p>
+      <div class="actions">
+        <a class="btn solid" href="robotics.html">Research &amp; projects</a>
+        <a class="btn" href="resume.html">Resume</a>
+        <a class="btn" href="https://github.com/georgechanortiz" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:georgechan930@gmail.com">Email</a>
+      </div>
+    </div>
+    <img class="hero-photo" src="Files/headshot.jpg" alt="George Ortiz">
   </div>
 </section>
-
-<!-- ===================== HERO ===================== -->
-
 
 <main class="wrap">
 
   <!-- ===================== ABOUT ===================== -->
   <section id="about" class="about">
     <div class="sec-head"><h2>Who I am</h2></div>
-    <div>
+    <div class="about-body">
       <p class="body-text">
         I am a second-year Master's student in Mechanical Engineering at Carnegie Mellon University. 
         My research in the <a href="https://www.cmu.edu/me/robomechanicslab/">Robomechanics Lab</a>,  advised by  
@@ -65,7 +60,29 @@
         I'm originally from Queens, NYC and am currently based in Pittsburgh. 
       </p>
     </div>
-    <img src="Files/headshot.jpg" alt="George Ortiz">
+  </section>
+
+  <!-- ===================== RESEARCH ===================== -->
+  <section id="research">
+    <div class="sec-head"><h2>Research</h2></div>
+    <ul class="pubs">
+      <li>
+        <div class="tag"><span>Under review</span> <span>ICRA 2026</span></div>
+        <div>
+          <h3><a href="robotics.html#beam-walk">Duty Factor Predicts Robust Constrained Quadrupedal Locomotion Across Gait Types</a></h3>
+          <p>Gait timing alone keeps a quadruped stable on narrow terrain. A Unitree Go2 crossed a 15&nbsp;cm beam in all 30 trials at duty factor 0.75, with no tail or reaction wheel.</p>
+          <div class="pub-links"><a href="https://arxiv.org/abs/2609.22073" target="_blank" rel="noopener">arXiv</a><a href="robotics.html#beam-walk">Project</a></div>
+        </div>
+      </li>
+      <li>
+        <div class="tag"><span>In progress</span> <span>with FieldAI</span></div>
+        <div>
+          <h3><a href="robotics.html#quad">Locomotion Through Deep Mud</a></h3>
+          <p>A reduced-order model of mud forces and an RMA-style estimator for mud-adaptive control. Policies ran 125.7% faster at 58.5% lower cost of transport in a high-fidelity MPM simulator.</p>
+          <div class="pub-links"><a href="https://sbel.wisc.edu/outreach/magic/magic-2026/" target="_blank" rel="noopener">MaGIC 2026 poster</a><a href="robotics.html#quad">Project</a></div>
+        </div>
+      </li>
+    </ul>
   </section>
 
   <!-- ===================== NEWS ===================== -->
@@ -303,11 +320,11 @@
       <a href="mailto:georgechan930@gmail.com">georgechan930@gmail.com</a>
       <a href="https://github.com/georgechanortiz" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/george-ortiz-12120420b/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="playground.html">Sim playground</a>
     </div>
     <div class="copy">© 2026 George Ortiz</div>
   </div>
 </footer>
 
-<script src="mudbot.js" defer></script>
 </body>
 </html>
