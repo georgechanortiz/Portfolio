@@ -6,19 +6,25 @@
 <title>George Ortiz | Robotics Researcher</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Onest:wght@300..700&display=swap" rel="stylesheet">
+<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)})();</script>
 <link rel="stylesheet" href="theme.css">
 </head>
 <body>
 
 <header>
   <div class="wrap">
-    <a class="mark" href="index.html">GEORGE ORTIZ<span></span></a>
+    <a class="mark" href="index.html"><strong>George</strong> Ortiz</a>
     <nav>
       <a href="robotics.html">Robotics</a>
       <a href="miscellaneous.html">Extracurriculars</a>
       <a href="resume.html">Resume</a>
     </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" hidden>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <span class="knob"></span>
+    </button>
   </div>
 </header>
 
@@ -27,10 +33,10 @@
   <div class="wrap hero-grid">
     <div class="hero-text">
       <h1>George Ortiz</h1>
-      <p class="status">MS Mechanical Engineering, CMU, 2027<br>Robomechanics Lab, advised by Prof. Aaron Johnson</p>
+      <p class="status">M.S. Mechanical Engineering, CMU, 2027</p>
       <div class="actions">
-        <a class="btn solid" href="robotics.html">Research &amp; projects</a>
-        <a class="btn" href="resume.html">Resume</a>
+        <a class="btn solid" href="robotics.html">Research &amp; Projects</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=HZDw6rIAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
         <a class="btn" href="https://github.com/georgechanortiz" target="_blank" rel="noopener">GitHub</a>
         <a class="btn" href="mailto:georgechan930@gmail.com">Email</a>
       </div>
@@ -43,64 +49,72 @@
 
   <!-- ===================== ABOUT ===================== -->
   <section id="about" class="about">
-    <div class="sec-head"><h2>Who I am</h2></div>
+    <div class="sec-head"><h2>Who I Am</h2></div>
     <div class="about-body">
       <p class="body-text">
-        I am a second-year Master's student in Mechanical Engineering at Carnegie Mellon University. 
-        My research in the <a href="https://www.cmu.edu/me/robomechanicslab/">Robomechanics Lab</a>,  advised by  
+        I am a second-year Master's student in Mechanical Engineering at Carnegie Mellon University.
+        My research in the <a href="https://www.cmu.edu/me/robomechanicslab/">Robomechanics Lab</a>, advised by
         <a href="https://www.meche.engineering.cmu.edu/directory/bios/johnson-aaron.html">Prof. Aaron Johnson</a>,
-        involves simulating quadrupeds in different environments, deploying policies and running hardware experiments, and designing robust learned 
-        controllers over complex, contact-rich natural environments. 
-
+        involves simulating quadrupeds in different environments, deploying policies and running hardware experiments, and designing robust learned
+        controllers over complex, contact-rich natural environments.
       </p>
       <p class="body-text">
-        Prior to CMU, I earned my Bachelors of Engineering in Mechanical Engineering from Stevens institute of Technology, where I worked 
-        in the <a href="https://prooflab.stevens.edu/">PROOF Lab</a> under 
-        <a href="https://www.stevens.edu/profile/kpochira">Prof. Kishore Pochiraju</a> designing algorithms for manipulation tasks. 
-        I'm originally from Queens, NYC and am currently based in Pittsburgh. 
+        Prior to CMU, I earned my Bachelors of Engineering in Mechanical Engineering from Stevens Institute of Technology, where I worked
+        in the <a href="https://prooflab.stevens.edu/">PROOF Lab</a> under
+        <a href="https://www.stevens.edu/profile/kpochira">Prof. Kishore Pochiraju</a> designing algorithms for manipulation tasks.
+        I'm originally from Queens, NYC and am currently based in Pittsburgh.
       </p>
     </div>
   </section>
 
-  <!-- ===================== RESEARCH ===================== -->
-  <section id="research">
-    <div class="sec-head"><h2>Research</h2></div>
-    <ul class="pubs">
-      <li>
-        <div class="tag"><span>Under review</span> <span>ICRA 2026</span></div>
-        <div>
-          <h3><a href="robotics.html#beam-walk">Duty Factor Predicts Robust Constrained Quadrupedal Locomotion Across Gait Types</a></h3>
-          <p>Gait timing alone keeps a quadruped stable on narrow terrain. A Unitree Go2 crossed a 15&nbsp;cm beam in all 30 trials at duty factor 0.75, with no tail or reaction wheel.</p>
-          <div class="pub-links"><a href="https://arxiv.org/abs/2609.22073" target="_blank" rel="noopener">arXiv</a><a href="robotics.html#beam-walk">Project</a></div>
+  <!-- ===================== PROJECT CARDS (see go2cards.js) ===================== -->
+  <section id="projects" class="pcards-section">
+    <div class="sec-head"><h2>Selected Projects</h2></div>
+    <div class="pcards">
+
+      <a class="pcard" data-scene="mud" href="robotics.html#quad" aria-label="Deep Mud: sim-to-real mud modeling for adaptive locomotion, with FieldAI. View project">
+        <div class="pcard-scene" aria-hidden="true"><canvas></canvas></div>
+        <div class="pcard-head">
+          <h3>Deep Mud</h3>
+          <p>Sim-to-real mud modeling for adaptive locomotion, with FieldAI</p>
         </div>
-      </li>
-      <li>
-        <div class="tag"><span>In progress</span> <span>with FieldAI</span></div>
-        <div>
-          <h3><a href="robotics.html#quad">Locomotion Through Deep Mud</a></h3>
-          <p>A reduced-order model of mud forces and an RMA-style estimator for mud-adaptive control. Policies ran 125.7% faster at 58.5% lower cost of transport in a high-fidelity MPM simulator.</p>
-          <div class="pub-links"><a href="https://sbel.wisc.edu/outreach/magic/magic-2026/" target="_blank" rel="noopener">MaGIC 2026 poster</a><a href="robotics.html#quad">Project</a></div>
+        <div class="pcard-foot"><span class="pcard-go">View project</span><span class="pcard-arrow" aria-hidden="true">&rarr;</span></div>
+      </a>
+
+      <a class="pcard" data-scene="vines" href="robotics.html#mujoco" aria-label="Vines: sim-to-real policies that escape entanglements, tested on hardware. View project">
+        <div class="pcard-scene" aria-hidden="true"><canvas></canvas></div>
+        <div class="pcard-head">
+          <h3>Vines</h3>
+          <p>Sim-to-real policies that escape entanglements, tested on hardware</p>
         </div>
-      </li>
-    </ul>
+        <div class="pcard-foot"><span class="pcard-go">View project</span><span class="pcard-arrow" aria-hidden="true">&rarr;</span></div>
+      </a>
+
+      <a class="pcard" data-scene="beam" href="robotics.html#beam-walk" aria-label="Balance Beam: duty factor, not gait type, predicts robust beam walking. View project">
+        <div class="pcard-scene" aria-hidden="true"><canvas></canvas></div>
+        <div class="pcard-head">
+          <h3>Balance Beam</h3>
+          <p>Duty factor, not gait type, predicts robust beam walking</p>
+        </div>
+        <div class="pcard-foot"><span class="pcard-go">View project</span><span class="pcard-arrow" aria-hidden="true">&rarr;</span></div>
+      </a>
+
+    </div>
   </section>
 
   <!-- ===================== NEWS ===================== -->
   <section id="news">
-    <div class="sec-head">
-      <h2>Recent news</h2>
-    </div>
+    <div class="sec-head"><h2>Recent News</h2></div>
 
     <ul class="news">
-
 
       <li class="latest">
         <div class="when">Sep 2026</div>
         <div class="item">
           <div>
             <p>
-              I attended the MaGIC 2026 (Machine-Ground Interaction Consortium) conference, where I  
-              presented a poster on my research on reduced order modeling for locomotion through deep mud. 
+              I attended the MaGIC 2026 (Machine-Ground Interaction Consortium) conference, where I
+              presented a poster on my research on reduced order modeling for locomotion through deep mud.
               <a href="https://sbel.wisc.edu/outreach/magic/magic-2026/"
                  target="_blank" rel="noopener">Conference Link</a>
             </p>
@@ -108,20 +122,18 @@
           <a class="thumb-link"
              href="https://example.com/article"
              target="_blank" rel="noopener">
-            <img src="Files/RoboticsProjs/magic-2026-group-pic.JPG" alt="Short description of the image">
+            <img src="Files/RoboticsProjs/magic-2026-group-pic.JPG" alt="Group photo at the MaGIC 2026 conference">
           </a>
         </div>
       </li>
 
-
-    
       <li>
         <div class="when">May 2026</div>
         <div class="item">
           <div>
             <p>
-              I met <b>Jensen Huang</b>, the founder and CEO of NVIDIA, at Carnegie Mellon's pre-commencement 
-              and had the opportunity to share how I am utilizing Nvidia Omniverse in my research.
+              I met <b>Jensen Huang</b>, founder and CEO of NVIDIA, at a reception ahead of Carnegie Mellon's
+              2026 commencement, and shared how I'm using NVIDIA Omniverse in my research.
               <a href="https://www.cmu.edu/news/stories/archives/2026/may/nvidia-founder-ceo-jensen-huang-to-carnegie-mellon-university-graduates-shape-what-comes-next"
                  target="_blank" rel="noopener">CMU News</a>
             </p>
@@ -139,8 +151,8 @@
         <div class="item">
           <div>
             <p>
-              My research on training adaptive policies for quadruped robots to traverse muddy terrain, conducted 
-              in collaboration with <b>FieldAI</b>, was featured in a CMU Engineering article. 
+              My research on training adaptive policies for quadruped robots to traverse muddy terrain, conducted
+              in collaboration with <b>FieldAI</b>, was featured in a CMU Engineering article.
               <a href="https://engineering.cmu.edu/news-events/news/2026/05/05-robots-walk-through-mud.html"
                  target="_blank" rel="noopener">CMU Engineering</a>
             </p>
@@ -153,28 +165,6 @@
         </div>
       </li>
 
-      <!-- 
-
-      <li class="latest">
-        <div class="when">Month Year</div>
-        <div class="item">
-          <div>
-            <p>
-              One or two sentences about what happened. Use <b>bold</b> for
-              names of people, labs, or companies worth highlighting.
-              <a href="https://example.com/article"
-                 target="_blank" rel="noopener">Link Text</a>
-            </p>
-          </div>
-          <a class="thumb-link"
-             href="https://example.com/article"
-             target="_blank" rel="noopener">
-            <img src="Files/Home/your-image.webp" alt="Short description of the image">
-          </a>
-        </div>
-      </li>
-      
- -->
     </ul>
   </section>
 
@@ -255,63 +245,6 @@
     </div>
   </section>
   -->
-
-  <!-- ===================== PROJECTS ===================== -->
-  <section id="projects">
-    <div class="sec-head">
-      <h2>Selected projects</h2>
-    </div>
-
-    <div class="grid">
-      <a class="card" href="robotics.html#quad">
-        <div class="thumb"><img src="Files/RoboticsProjs/GradResearch/MPMSimwith2Muds.gif" alt="Quadruped walking through simulated mud in an MPM environment"></div>
-        <div class="txt">
-          <h3>Quadruped Locomotion Through Mud</h3>
-          <p>Reduced-order models of mud forces and learned controllers for mud-adaptive locomotion, with FieldAI.</p>
-        </div>
-      </a>
-
-      <a class="card" href="robotics.html#mujoco">
-        <div class="thumb"><video src="Files/RoboticsProjs/GradResearch/MuJoCo/Screencast from 2026-06-10 21-40-22.webm.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Quadruped running in MuJoCo through Quad-SDK"></video></div>
-        <div class="txt">
-          <h3>Quad-SDK: MuJoCo Integration</h3>
-          <p>MuJoCo support for Quad-SDK's ROS2 control stack, plus Python tools for analyzing hardware runs.</p>
-        </div>
-      </a>
-
-      <a class="card" href="robotics.html#fsd">
-        <div class="thumb"><img src="Files/RoboticsProjs/MCTProject/FSDProj.png" alt="Self-driving Tesla Model 3 simulated in Webots"></div>
-        <div class="txt">
-          <h3>SLAM and FSD for a Tesla Model 3</h3>
-          <p>PID, LQR and MPC controllers compared in Webots, with A* replanning and EKF SLAM.</p>
-        </div>
-      </a>
-
-      <a class="card" href="robotics.html#camera">
-        <div class="thumb"><img src="Files/RoboticsProjs/UndergradResearch/cameravision.png" alt="Camera vision detection of coloured cubes for pick and place"></div>
-        <div class="txt">
-          <h3>Pick and Place Camera Algorithm</h3>
-          <p>YOLOv8 model driving a Doosan H2515 arm over a TCP client-server link.</p>
-        </div>
-      </a>
-
-      <a class="card" href="robotics.html#hackathon">
-        <div class="thumb"><img src="Files/RoboticsProjs/Hackathon/drawingdollarsign.png" alt="SO-100 robot arm drawing a dollar sign"></div>
-        <div class="txt">
-          <h3>LeRobot Hackathon — SO-100</h3>
-          <p>Filtering and frame skipping doubled task speed. Won Most Innovative Use of Data.</p>
-        </div>
-      </a>
-
-      <a class="card" href="robotics.html#manipulation">
-        <div class="thumb"><img src="Files/RoboticsProjs/Manipulation/3dresolvedrates.png" alt="Resolved rates manipulator simulation in MATLAB"></div>
-        <div class="txt">
-          <h3>Resolved Rates and Manipulation</h3>
-          <p>Null-space projection and min-norm pseudoinverse redundancy resolution in MATLAB.</p>
-        </div>
-      </a>
-    </div>
-  </section>
 </main>
 
 <footer class="wrap">
@@ -322,9 +255,12 @@
       <a href="https://www.linkedin.com/in/george-ortiz-12120420b/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="playground.html">Sim playground</a>
     </div>
-    <div class="copy">© 2026 George Ortiz</div>
+    <div class="copy">&copy; 2026 George Ortiz &middot; Design based on <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener">al-folio</a> by Maruan Al-Shedivat (MIT)</div>
   </div>
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="go2cards.js" defer></script>
+<script src="theme-toggle.js" defer></script>
 </body>
 </html>

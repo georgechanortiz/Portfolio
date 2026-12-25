@@ -1,6 +1,9 @@
 // Interactive banner: a quadruped trotting through mud.
 // Drag across the mud to lead it; grab the robot to pick it up and toss it.
+// Used by playground.html (2D canvas, independent of the 3D homepage cards in go2cards.js).
 (() => {
+  'use strict';
+
   const canvas = document.getElementById('mud-banner');
   if (!canvas) return;
   const ctx = canvas.getContext('2d');
@@ -101,7 +104,7 @@
     const base = Math.atan2(fy - hy, fx - hx);
     const ka = [hx + l1 * Math.cos(base + a), hy + l1 * Math.sin(base + a)];
     const kb = [hx + l1 * Math.cos(base - a), hy + l1 * Math.sin(base - a)];
-    // Knees point backward, like Spot's
+    // knees point backward
     const k = (ka[0] * facing < kb[0] * facing) ? ka : kb;
     return { kx: k[0], ky: k[1], fx, fy };
   }
@@ -566,7 +569,6 @@
     for (let x = (W / 2) % g; x < W; x += g) { ctx.moveTo(x + 0.5, 0); ctx.lineTo(x + 0.5, top); }
     for (let y = top - g; y > 0; y -= g) { ctx.moveTo(0, y + 0.5); ctx.lineTo(W, y + 0.5); }
     ctx.stroke();
-
 
     // mud plane (top surface seen at a shallow angle)
     const pg = ctx.createLinearGradient(0, top, 0, groundY);

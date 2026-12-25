@@ -6,7 +6,8 @@
 <title>George Ortiz | Extracurriculars</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300..700&display=swap" rel="stylesheet">
+<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)})();</script>
 <link rel="stylesheet" href="theme.css">
 <link rel="stylesheet" href="projects.css">
 </head>
@@ -14,18 +15,23 @@
 
 <header>
   <div class="wrap">
-    <a class="mark" href="index.html">GEORGE ORTIZ<span></span></a>
+    <a class="mark" href="index.html"><strong>George</strong> Ortiz</a>
     <nav>
       <a href="robotics.html">Robotics</a>
       <a href="miscellaneous.html" aria-current="page">Extracurriculars</a>
       <a href="resume.html">Resume</a>
     </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" hidden>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <span class="knob"></span>
+    </button>
   </div>
 </header>
 
 <div class="mast">
   <h1>Making and Side Projects</h1>
-  <p>Woodworking, machining and fabrication, materials research, and the software I build outside the lab</p>
+  <p>Woodworking, machining and fabrication, and materials research</p>
 </div>
 
 <!-- category filter -->
@@ -41,7 +47,6 @@
         <button type="button" role="menuitemradio" data-cap="woodworking" aria-pressed="false">Woodworking</button>
         <button type="button" role="menuitemradio" data-cap="machining" aria-pressed="false">Machining &amp; Fabrication</button>
         <button type="button" role="menuitemradio" data-cap="research" aria-pressed="false">Research</button>
-        <button type="button" role="menuitemradio" data-cap="software" aria-pressed="false">Software</button>
       </div>
     </div>
     <span class="tally" id="tally"></span>
@@ -178,32 +183,9 @@
   </article>
 
   <!-- ============ 06 ============ -->
-  <article class="proj" id="vgeorge" data-cap="software">
-    <div class="proj-head">
-      <span class="num">06</span>
-      <div>
-        <h2>VGEORGE</h2>
-        <div class="where">Personal project</div>
-      </div>
-    </div>
-    <div class="proj-body">
-      <div class="media">
-        <div class="main"><img src="Files/MiscProjs/vgeorge.jpg" alt="VGEORGE, a home assistant built with PyTorch"></div>
-        <div class="cap">VGEORGE, the home assistant build</div>
-      </div>
-      <div class="text">
-        <p>Virtually Generated Engineered Organic Realistic George E-assistant (haha). I followed a YouTube tutorial on building a home assistant with AI and modified the code for what I wanted from it. A neural network with natural language processing takes vocal commands and maps them to functions. A YAML file holds all the inputs and maps them to outputs, which can themselves be functions that break the input down further &mdash; a weather API returning a default temperature you set, or the forecast for a location you name.</p>
-        <p>The modules I wrote include the weather API, a random number generator, a timer, and a Google search feature. I used Google text-to-speech to make the voice sound less robotic. If I redid this project I would push more generalisability deeper into the layers and add custom apps like notetaking, calendar entries, and event notifications.</p>
-        <ul class="chips"><li>PyTorch</li><li>NLP</li><li>API Calls</li><li>Python</li></ul>
-        <div class="out"><a href="https://github.com/georgechanortiz/V2GEORGE" target="_blank" rel="noopener">GitHub &#8599;</a></div>
-      </div>
-    </div>
-  </article>
-
-  <!-- ============ 07 ============ -->
   <article class="proj" id="fixture" data-cap="machining">
     <div class="proj-head">
-      <span class="num">07</span>
+      <span class="num">06</span>
       <div>
         <h2>Fixture for Securing Castings</h2>
         <div class="where">Zimmer Biomet</div>
@@ -232,10 +214,11 @@
       <a href="https://github.com/georgechanortiz" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/george-ortiz-12120420b/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
-    <div class="copy">&copy; 2026 George Ortiz</div>
+    <div class="copy">&copy; 2026 George Ortiz &middot; Design based on <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener">al-folio</a> by Maruan Al-Shedivat (MIT)</div>
   </div>
 </footer>
 
 <script src="projects.js"></script>
+<script src="theme-toggle.js" defer></script>
 </body>
 </html>

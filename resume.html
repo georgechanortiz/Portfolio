@@ -1,44 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>George Ortiz | Resume</title>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="theme.css">
-        <link rel="stylesheet" href="stylestabs.css">
-    </head>
-    <body>
-        <header>
-            <div class="wrap">
-                <a class="mark" href="index.html">GEORGE ORTIZ<span>.</span></a>
-                <nav>
-                    <a href="robotics.html">Robotics</a>
-                    <a href="miscellaneous.html">Extracurriculars</a>
-                    <a href="resume.html" aria-current="page">Resume</a>
-                </nav>
-            </div>
-        </header>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>George Ortiz | Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300..700&display=swap" rel="stylesheet">
+<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)})();</script>
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="stylestabs.css">
+</head>
+<body>
 
-        <section class="pdf-container">
-            <iframe src="Files/Resume/George Ortiz Resume.pdf" class="pdf-viewer">
-                This browser does not support PDFs. Please download the PDF to view it:
-                <a href="Files/Resume/George Ortiz Resume.pdf">Download PDF</a>.
-            </iframe>
-        </section>
+<header>
+  <div class="wrap">
+    <a class="mark" href="index.html"><strong>George</strong> Ortiz</a>
+    <nav>
+      <a href="robotics.html">Robotics</a>
+      <a href="miscellaneous.html">Extracurriculars</a>
+      <a href="resume.html" aria-current="page">Resume</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" hidden>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <span class="knob"></span>
+    </button>
+  </div>
+</header>
 
-        <footer class="wrap">
-          <div class="inner">
-            <div class="links">
-              <a href="mailto:georgechan930@gmail.com">georgechan930@gmail.com</a>
-              <a href="https://github.com/georgechanortiz" target="_blank" rel="noopener">GitHub</a>
-              <a href="https://www.linkedin.com/in/george-ortiz-12120420b/" target="_blank" rel="noopener">LinkedIn</a>
-            </div>
-            <div class="copy">© 2026 George Ortiz</div>
-          </div>
-        </footer>
+<section class="pdf-container">
+  <iframe src="Files/Resume/George Ortiz Resume.pdf" class="pdf-viewer" title="George Ortiz resume (PDF)">
+    This browser does not support PDFs. Please download the PDF to view it:
+    <a href="Files/Resume/George Ortiz Resume.pdf">Download PDF</a>.
+  </iframe>
+</section>
 
-    </body>
+<footer class="wrap">
+  <div class="inner">
+    <div class="links">
+      <a href="mailto:georgechan930@gmail.com">georgechan930@gmail.com</a>
+      <a href="https://github.com/georgechanortiz" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/george-ortiz-12120420b/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="copy">&copy; 2026 George Ortiz &middot; Design based on <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener">al-folio</a> by Maruan Al-Shedivat (MIT)</div>
+  </div>
+</footer>
+
+<script src="theme-toggle.js" defer></script>
+</body>
 </html>
